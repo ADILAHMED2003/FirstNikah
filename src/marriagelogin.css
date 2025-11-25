@@ -1,0 +1,237 @@
+    .backGround{
+
+        /* margin :100px 0px 0px 0px; */
+        /* background-color: #70353e; */
+        background-color: #7a474f;
+        height: 100vh;
+        width: 100vw;
+        display: flex;
+        /* justify-content: center; */
+        align-items: center;
+    }
+
+
+.backGround h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 100px 0px 10px 0px;
+}
+
+.topic h1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 100;
+    font-size: 40px;
+}
+
+.parentnikkah {
+    border: 2px solid black;
+    box-shadow: 15px 19px 15px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: row;
+    height: 500px;
+    width: 750px;
+    text-align: center;
+    margin: 0 auto;
+    max-width: 90%;
+}
+
+.pink {
+    background-image: url("https://w0.peakpx.com/wallpaper/794/231/HD-wallpaper-paper-heart-nr-pastel-abstract-aesthetic-background-iphone-local-screen-pink-rose-thumbnail.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    filter: brightness(79%);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    border-right: 2px solid black;
+    flex: 1;
+}
+
+.pink h1 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: rgb(17, 16, 16);
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.pink p {
+    font-size: 1.0rem;
+    line-height: 1.4;
+    color: rgb(14, 14, 14);
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.inputSide {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background: linear-gradient(to right, #dad7d8, #c7707c);
+    /* flex: 1; */
+}
+
+.inputSide h1 {
+    width: auto;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.inputSide input {
+    height: 40px;
+    width: 100%;
+    max-width: 250px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding: 0 10px;
+    font-size: 16px;
+}
+
+.inputSide button {
+    height: 40px;
+    width: 120px;
+    border-radius: 5px;
+    background-color: #c7707c;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.inputSide button:hover {
+    background-color: #b85f6b;
+}
+
+@media (max-width: 768px) {
+    .backGround h1 {
+        margin: 50px 0px 10px 0px;
+    }
+    
+    .topic h1 {
+        font-size: 28px;
+    }
+    
+    .parentnikkah {
+        flex-direction: column;
+        width: 95%;
+        height: auto;
+        min-height: 600px;
+    }
+    
+    .pink {
+        border-right: none;
+        border-bottom: 2px solid black;
+        padding: 30px 20px;
+        min-height: 200px;
+    }
+    
+    .pink h1 {
+        font-size: 1.3rem;
+        margin-bottom: 10px;
+    }
+    
+    .pink p {
+        font-size: 0.85rem;
+    }
+    
+    .inputSide {
+        padding: 40px 20px;
+        gap: 25px;
+    }
+    
+    .inputSide h1 {
+        font-size: 1.2rem;
+    }
+    
+    .inputSide input {
+        width: 100%;
+        max-width: 280px;
+        height: 45px;
+    }
+    
+    .inputSide button {
+        width: 140px;
+        height: 45px;
+    }
+}
+
+@media (max-width: 480px) {
+    .backGround h1 {
+        margin: 30px 0px 10px 0px;
+    }
+    
+    .topic h1 {
+        font-size: 24px;
+    }
+    
+    .parentnikkah {
+        width: 98%;
+        margin: 0 auto;
+    }
+    
+    .pink {
+        padding: 25px 15px;
+    }
+    
+    .pink h1 {
+        font-size: 1.1rem;
+    }
+    
+    .pink p {
+        font-size: 0.8rem;
+        line-height: 1.3;
+    }
+    
+    .inputSide {
+        padding: 30px 15px;
+        gap: 20px;
+    }
+    
+    .inputSide h1 {
+        font-size: 1.1rem;
+    }
+    
+    .inputSide input {
+        max-width: 100%;
+        height: 50px;
+        font-size: 16px;
+    }
+    
+    .inputSide button {
+        width: 120px;
+        height: 50px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 320px) {
+    .topic h1 {
+        font-size: 20px;
+    }
+    
+    .pink h1 {
+        font-size: 1rem;
+    }
+    
+    .pink p {
+        font-size: 0.75rem;
+    }
+    
+    .inputSide h1 {
+        font-size: 1rem;
+    }
+    
+    .inputSide input {
+        height: 45px;
+    }
+    
+    .inputSide button {
+        width: 100px;
+        height: 45px;
+        font-size: 14px;
+    }
+}

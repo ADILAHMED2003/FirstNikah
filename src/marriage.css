@@ -1,0 +1,739 @@
+/* Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Hero Section */
+.backGroundImg {
+    /* background-image: url("https://thumbs.dreamstime.com/z/muslim-bride-groom-looking-each-other-cartoon-character-design-isolated-white-background-vector-clip-art-illustration-137991760.jpg?ct=jpeg"); */
+    min-height: 100vh;
+    width: 100%;
+    filter: brightness(85%);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+}
+
+.arabicImg {
+    height: 81px;
+    width: 137px;
+    filter: brightness(127%);
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    cursor: pointer;
+}
+
+.loginButton {
+    padding: 8px 24px;
+    color: #080808;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    cursor: pointer;
+    background-color: #f4e4e7;
+    border: 2px solid #eed5d9;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.loginButton:hover {
+    border-radius: 10px;
+    background-color: #eed5d9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.languageSelector {
+    padding: 8px 12px;
+    background-color: #f4e4e7;
+    border: 2px solid #eed5d9;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    position: absolute;
+    top: 15px;
+    right: 127px;
+    transition: all 0.3s ease;
+}
+
+.languageSelector:hover {
+    background-color: #eed5d9;
+}
+
+.textUnderImg {
+    margin: 80px 0 30px 0;
+    padding: 0 20px;
+    max-width: 900px;
+}
+
+.welcome {
+    color: #e80760;
+    font-size: 1.2rem;
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.4);
+    margin-bottom: 20px;
+}
+
+.welcome h1 {
+    margin: 0;
+    line-height: 1.4;
+}
+
+.textUnderImg > h1 {
+    color: #fff;
+    font-size: 2.5rem;
+    margin: 20px 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.textUnderImg > h2 {
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: 400;
+    line-height: 1.6;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.registerAndDownloadNikkah {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.register {
+    background-color: rgb(213, 170, 177);
+    border: 2px solid white;
+    padding: 12px 40px;
+    cursor: pointer;
+    border-radius: 9px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.register:hover {
+    background-color: rgb(185, 139, 146);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.DownloadNikkah {
+    border-radius: 10px;
+    padding: 10px 20px;
+    background-color: rgb(212, 212, 168);
+    border: 2px solid #c9c969;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+/* App Store Buttons */
+.btn, .abtn {
+    padding: 12px 16px;
+    margin: 5px;
+    font-size: 18px;
+    border-radius: 6px;
+    text-align: center;
+    cursor: pointer;
+    border: 1px solid transparent;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.btn-google, .btn-apple {
+    color: #fff;
+    background-color: #111;
+    border-color: #000;
+    padding: 15px 16px 5px 40px;
+    position: relative;
+    font-family: "fontfutura", sans-serif;
+    font-weight: 600;
+}
+
+.btn-google:hover, .btn-apple:hover {
+    background-color: #333;
+    transform: translateY(-2px);
+}
+
+.btn-google::before {
+    content: "";
+    background-image: url("https://4.bp.blogspot.com/-52U3eP2JDM4/WSkIT1vbUxI/AAAAAAAArQA/iF1BeARv2To-2FGQU7V6UbNPivuv_lccACLcB/s30/nexus2cee_ic_launcher_play_store_new-1.png");
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    left: 6px;
+    top: 50%;
+    margin-top: -15px;
+}
+
+.btn-google::after {
+    content: "GET IT ON";
+    position: absolute;
+    top: 5px;
+    left: 40px;
+    font-size: 10px;
+    font-weight: 400;
+}
+
+.btn-apple::before {
+    content: "";
+    background-image: url("https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg");
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    left: 4px;
+    top: 45%;
+    margin-top: -15px;
+    background-color: black;
+}
+
+.btn-apple::after {
+    content: "Download on the";
+    position: absolute;
+    top: 5px;
+    left: 40px;
+    font-size: 10px;
+    font-weight: 400;
+}
+
+/* Features Section (Parent2) */
+.parent2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    padding: 60px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.parent2 > div {
+    text-align: center;
+    padding: 20px;
+}
+
+.searchImg, .photoImg, .communicationImg, .notificationImg {
+    height: 70px;
+    width: 70px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.searchImg, .notificationImg {
+    border: 2px solid #1059b3;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.communicationImg {
+    border-radius: 10px;
+}
+
+.photoImg {
+    border-radius: 50%;
+}
+
+.parent2 img:hover {
+    transform: scale(1.1);
+}
+
+.parent2 h1 {
+    color: #1059b3;
+    font-size: 1.5rem;
+    margin: 15px 0 10px 0;
+}
+
+.parent2 p {
+    color: #555;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Mobile App Section (Parent3) */
+.parent3 {
+    background: linear-gradient(135deg, #5f9ea0 0%, #4a7c7e 100%);
+    padding: 60px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+.mobileImg {
+    height: 450px;
+    width: auto;
+    max-width: 300px;
+    object-fit: contain;
+}
+
+.parent3Content {
+    max-width: 600px;
+    color: white;
+}
+
+.nikkahMobile h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.nikkahMobile p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.nikkahMobile hr {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    margin: 20px 0;
+}
+
+.parent3Content > h1 {
+    font-size: 1.8rem;
+    margin: 20px 0;
+}
+
+.parent3Content ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.parent3Content ul li {
+    padding: 10px 0;
+    font-size: 1.1rem;
+    position: relative;
+    padding-left: 30px;
+}
+
+.parent3Content ul li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #90ee90;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.parent3GoogleAndAppleButton {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+/* About Section (Parent4) */
+.parent4 {
+    padding: 60px 40px;
+    background-color: #e5e5e5;
+}
+
+.parenttt4 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.parenttt4 h1 {
+    color: #11396e;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.parenttt4 h2 {
+    display: inline-block;
+    border-radius: 18px;
+    border: 2px solid #11396e;
+    padding: 10px 30px;
+    background-color: #a3d6ff;
+    font-size: 1.3rem;
+}
+
+.parent4 p {
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #333;
+    padding: 0 20px;
+}
+
+/* Search By Section (Parent5) - Matching Uploaded Image */
+.parent5 {
+    padding: 60px 40px;
+    background-color: #ffffff;
+}
+
+.parent5 > h1 {
+    text-align: center;
+    color: #006ba6;
+    font-size: 2rem;
+    margin-bottom: 50px;
+    font-weight: 600;
+}
+
+.searchSection {
+    margin-bottom: 40px;
+    padding: 25px 30px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.sectionTitle {
+    color: #333;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.searchItems {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.searchItems span {
+    background-color: #ffffff;
+    border: 1px solid #d0d0d0;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    color: #555;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.searchItems span:hover {
+    background-color: #e3f2fd;
+    border-color: #006ba6;
+    color: #006ba6;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0, 107, 166, 0.2);
+}
+
+/* Responsive Design */
+
+/* Tablet (1024px) */
+@media screen and (max-width: 1024px) {
+    .textUnderImg > h1 {
+        font-size: 2rem;
+    }
+    
+    .textUnderImg > h2 {
+        font-size: 1.1rem;
+    }
+    
+    .parent2 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+        padding: 40px 30px;
+    }
+    
+    .parent3 {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .mobileImg {
+        height: 350px;
+    }
+    
+    .parent3Content {
+        max-width: 100%;
+    }
+    
+    .parent3GoogleAndAppleButton {
+        justify-content: center;
+    }
+    
+    .parenttt4 h1 {
+        font-size: 1.8rem;
+    }
+    
+    .parenttt4 h2 {
+        font-size: 1.1rem;
+    }
+    
+    .searchSection {
+        padding: 20px 25px;
+    }
+}
+
+/* Tablet (768px) */
+@media screen and (max-width: 768px) {
+    .arabicImg {
+        height: 60px;
+        width: 100px;
+    }
+    
+    .loginButton {
+        padding: 6px 18px;
+        font-size: 14px;
+        top: 10px;
+        right: 10px;
+    }
+    
+    .languageSelector {
+        padding: 6px 10px;
+        font-size: 13px;
+        top: 10px;
+        right: 95px;
+    }
+    
+    .textUnderImg {
+        margin: 70px 0 20px 0;
+    }
+    
+    .textUnderImg > h1 {
+        font-size: 1.6rem;
+    }
+    
+    .textUnderImg > h2 {
+        font-size: 1rem;
+    }
+    
+    .welcome {
+        font-size: 1rem;
+    }
+    
+    .parent2 {
+        grid-template-columns: 1fr;
+        padding: 40px 20px;
+        gap: 40px;
+    }
+    
+    .parent3 {
+        padding: 40px 20px;
+    }
+    
+    .mobileImg {
+        height: 300px;
+    }
+    
+    .nikkahMobile h1 {
+        font-size: 1.6rem;
+    }
+    
+    .parent3Content > h1 {
+        font-size: 1.4rem;
+    }
+    
+    .parent4 {
+        padding: 40px 20px;
+    }
+    
+    .parenttt4 h1 {
+        font-size: 1.5rem;
+    }
+    
+    .parenttt4 h2 {
+        font-size: 1rem;
+        padding: 8px 20px;
+    }
+    
+    .parent5 {
+        padding: 40px 20px;
+    }
+    
+    .parent5 > h1 {
+        font-size: 1.6rem;
+        margin-bottom: 40px;
+    }
+    
+    .searchSection {
+        padding: 20px;
+        margin-bottom: 30px;
+    }
+    
+    .sectionTitle {
+        display: block;
+        margin-bottom: 15px;
+        font-size: 1rem;
+    }
+    
+    .searchItems {
+        display: flex;
+    }
+    
+}
+
+/* Mobile (480px) */
+@media screen and (max-width: 480px) {
+    
+.backGroundImg{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+        
+}
+    
+    .arabicImg {
+        height: 50px;
+        width: 80px;
+    }
+    
+    .loginButton {
+        padding: 5px 12px;
+        font-size: 12px;
+        top: 8px;
+        right: 8px;
+    }
+    
+    .languageSelector {
+        padding: 5px 8px;
+        font-size: 11px;
+        top: 8px;
+        right: 75px;
+    }
+    
+    .textUnderImg {
+        margin: 60px 0 15px 0;
+        padding: 0 15px;
+    }
+    
+    .textUnderImg > h1 {
+        font-size: 1.3rem;
+    }
+    
+    .textUnderImg > h2 {
+        font-size: 0.95rem;
+    }
+    
+    .welcome {
+        font-size: 0.85rem;
+    }
+    
+    .welcome h1 {
+        font-size: 1.4rem;
+    }
+    
+    .register {
+        padding: 10px 30px;
+        font-size: 1rem;
+    }
+    
+    .DownloadNikkah {
+        font-size: 0.85rem;
+        padding: 8px 15px;
+    }
+    
+    .btn, .abtn {
+        font-size: 14px;
+        /* padding: 10px 12px; */
+        margin: 5px 3px;
+    }
+    .abtn{
+        /* padding: 10px 12px; */
+        /* min-width: 42vw; */
+        width: 137px;
+
+
+    }
+    
+    .parent2 {
+        padding: 30px 15px;
+        gap: 30px;
+    }
+    
+    .parent2 h1 {
+        font-size: 1.2rem;
+    }
+    
+    .parent2 p {
+        font-size: 0.9rem;
+    }
+    
+    .searchImg, .photoImg, .communicationImg, .notificationImg {
+        height: 60px;
+        width: 60px;
+    }
+    
+    .parent3 {
+        padding: 30px 15px;
+    }
+    
+    .mobileImg {
+        height: 250px;
+    }
+    
+    .nikkahMobile h1 {
+        font-size: 1.3rem;
+    }
+    
+    .nikkahMobile p {
+        font-size: 0.9rem;
+    }
+    
+    .parent3Content > h1 {
+        font-size: 1.2rem;
+    }
+    
+    .parent3Content ul li {
+        font-size: 0.9rem;
+    }
+    
+    .parent3GoogleAndAppleButton {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .parent4 {
+        padding: 30px 15px;
+    }
+    
+    .parenttt4 h1 {
+        font-size: 1.2rem;
+    }
+    
+    .parenttt4 h2 {
+        font-size: 0.85rem;
+        padding: 6px 15px;
+    }
+    
+    .parent4 p {
+        font-size: 0.85rem;
+        line-height: 1.6;
+    }
+    
+    .parent5 {
+        padding: 30px 15px;
+    }
+    
+    .parent5 > h1 {
+        font-size: 1.3rem;
+        margin-bottom: 30px;
+    }
+    
+    .searchSection {
+        padding: 15px;
+        margin-bottom: 25px;
+    }
+    
+    .sectionTitle {
+        font-size: 0.95rem;
+        margin-bottom: 12px;
+    }
+    
+    .searchItems span {
+        padding: 7px 14px;
+        font-size: 0.85rem;
+    }
+}

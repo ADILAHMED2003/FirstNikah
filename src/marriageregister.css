@@ -1,0 +1,250 @@
+    .BackGround{
+
+        /* margin :100px 0px 0px 0px; */
+        /* background-color:  #b89c8b; */
+        /* background-color: #e7c9b6; */
+        background-color: #e2c5b2 ;
+        height: 100vh;
+        width: 100vw;
+        display: flex;
+        /* justify-content: center; */
+        align-items: center;
+        
+        
+    }
+    .BackGround h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 100px 0px 10px 0px;
+    }
+
+    .topic h1 {
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-weight: 100;
+        font-size: 40px;
+    }
+
+    .parentnikkah {
+        border: 2px solid black;
+        /* box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); */
+        /* box-shadow: 0 0 20px rgba(255, 182, 193, 0.4), 0 8px 25px rgba(0, 0, 0, 0.1); */
+
+        /* box-shadow: 4px 21px 22px rgba(0, 0, 0, 0.3); */
+        
+    box-shadow: 15px 19px 15px rgba(0, 0, 0, 0.3);
+
+
+        display: flex;
+        flex-direction: row;
+        height: 500px;
+        width: 750px;
+        text-align: center;
+        margin: 0 auto;
+        max-width: 90%;
+        
+    }
+
+    .orange {
+        background-image: url("https://i.pinimg.com/564x/6a/4d/60/6a4d6029c32afa1a49a0571f2870c15d.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        filter: brightness(89%);
+        padding: 20px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        border-right: 2px solid black;
+        flex: 1;
+    }
+
+    .orange h1 {
+        font-size: 1.6rem;
+        margin-bottom: 15px;
+        color: rgb(17, 16, 16);
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    }
+
+    .orange p {
+        font-size: 1.07rem;
+        line-height: 1.4;
+        color: rgb(14, 14, 14);
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    }
+
+    .InputSide {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+        /* background: linear-gradient(to right, #d8c1b0, #bfa292);  */
+        background: linear-gradient(to right, #e2cfc3, #b89c8b);
+
+
+        /* flex: 1; */
+    }
+
+    .InputSide h1 {
+        width: auto;
+        margin-bottom: 10px;
+        font-size: 1.5rem;
+    }
+
+    .InputSide input {
+        height: 80px;
+        width: 100%;
+        max-width: 250px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        padding: 0 10px;
+        font-size: 16px;
+    }
+
+    .InputSide button {
+        height: 100px;
+        width: 120px;
+        border-radius: 5px;
+        /* background-color: #a43d4b; */
+        background-color: #ac6336ad;
+        color: white;
+        border: none;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+
+    .InputSide button:hover {
+        background-color: #6a3d21ad;
+    }
+
+    @media (max-width: 768px) {
+        .backGround h1 {
+            margin: 50px 0px 10px 0px;
+        }
+
+        .topic h1 {
+            font-size: 28px;
+        }
+
+        .parentnikkah {
+            flex-direction: column;
+            width: 95%;
+            height: auto;
+            min-height: 600px;
+        }
+
+        .orange {
+            border-right: none;
+            border-bottom: 2px solid black;
+            padding: 30px 20px;
+            min-height: 200px;
+        }
+
+        .orange h1 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        .orange p {
+            font-size: 0.85rem;
+        }
+
+        .InputSide {
+            padding: 40px 20px;
+            gap: 25px;
+        }
+
+        .InputSide h1 {
+            font-size: 1.2rem;
+        }
+
+        .InputSide input {
+            width: 100%;
+            max-width: 280px;
+            height: 45px;
+        }
+
+        .InputSide button {
+            width: 140px;
+            height: 45px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .backGround h1 {
+            margin: 30px 0px 10px 0px;
+        }
+
+        .topic h1 {
+            font-size: 24px;
+        }
+
+        .parentnikkah {
+            width: 98%;
+            margin: 0 auto;
+        }
+
+        .orange {
+            padding: 25px 15px;
+        }
+
+        .orange h1 {
+            font-size: 1.1rem;
+        }
+
+        .orange p {
+            font-size: 0.8rem;
+            line-height: 1.3;
+        }
+
+        .InputSide {
+            padding: 30px 15px;
+            gap: 20px;
+        }
+
+        .InputSide h1 {
+            font-size: 1.1rem;
+        }
+
+        .InputSide input {
+            max-width: 100%;
+            height: 50px;
+            font-size: 16px;
+        }
+
+        .InputSide button {
+            width: 120px;
+            height: 50px;
+            font-size: 16px;
+        }
+    }
+
+    @media (max-width: 320px) {
+        .topic h1 {
+            font-size: 20px;
+        }
+
+        .orange h1 {
+            font-size: 1rem;
+        }
+
+        .orange p {
+            font-size: 0.75rem;
+        }
+
+        .InputSide h1 {
+            font-size: 1rem;
+        }
+
+        .InputSide input {
+            height: 45px;
+        }
+
+        .InputSide button {
+            width: 100px;
+            height: 45px;
+            font-size: 14px;
+        }
+    }

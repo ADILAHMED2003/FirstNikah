@@ -1,0 +1,24 @@
+.outerWrapper {
+  background-color: #F0EBE3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Full screen height */
+  width: 100vw;  /* Full screen width */
+}
+
+.fnparent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border: 2px solid black;
+  height: 500px;
+  width: 500px;
+}
+
+h1 {
+  background-color: rgb(242, 16, 16);
+  color: black;
+  font-size: 20px;
+}
